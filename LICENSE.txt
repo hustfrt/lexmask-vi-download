@@ -1,0 +1,15 @@
+LexMask-VI
+
+Copyright (c) 2026 hustfrt. All rights reserved.
+
+You may download, install and use this program free of charge, and pass on unmodified copies of the installer.
+The program is provided "as is", without warranty of any kind. It may miss personal information: always check
+the output before sharing it. The author is not liable for any damage arising from its use.
+This does not limit rights granted by the licenses of third-party components (see THIRD-PARTY-NOTICES.txt),
+including the right to modify and replace LGPL libraries and to reverse engineer for debugging such changes.
+
+Bạn được tải, cài đặt, sử dụng miễn phí và chia sẻ bản cài đặt nguyên vẹn. Chương trình được cung cấp "nguyên trạng",
+không có bảo đảm; có thể bỏ sót thông tin cá nhân, vì vậy hãy luôn kiểm tra kết quả trước khi gửi ra ngoài.
+
+可以免费下载、安装、使用，也可以转发未经修改的安装包。程序按现状提供，不作任何保证；可能漏掉个人信息，
+外发前请务必自行检查。第三方组件适用各自的许可证，见 THIRD-PARTY-NOTICES.txt。
